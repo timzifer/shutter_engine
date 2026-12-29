@@ -172,4 +172,4 @@ already in `requirements_test.txt`).
 
 ## License
 
-MIT
+[MIT](LICENSE)
